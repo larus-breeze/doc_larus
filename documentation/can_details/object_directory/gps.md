@@ -100,11 +100,11 @@ D-GNSS heading and relative position data are transmitted when `fix_type` bit 1 
 
 ID 0x146 D-GNSS Accuracy
 ---
-Name: dgnss_accuracy
-Object-ID Version: 0
-Type: Data Object
-Interval: 100 ms
-Length: 8 Bytes
+Name: dgnss_accuracy  
+Object-ID Version: 0  
+Type: Data Object  
+Interval: 100 ms  
+Length: 8 Bytes  
 Dynamic Id: Id(Heartbeat) - 0x400 + 0x06
 
     No  Datapoint                Type      Unit / Comment
@@ -114,11 +114,11 @@ Dynamic Id: Id(Heartbeat) - 0x400 + 0x06
 
 ID 0x147 D-GNSS Heading
 ---
-Name: dgnss_heading
-Object-ID Version: 0
-Type: Data Object
-Interval: 100 ms
-Length: 4 Bytes
+Name: dgnss_heading  
+Object-ID Version: 0  
+Type: Data Object  
+Interval: 100 ms  
+Length: 4 Bytes  
 Dynamic Id: Id(Heartbeat) - 0x400 + 0x07
 
     No  Datapoint                Type      Unit / Comment
@@ -127,11 +127,11 @@ Dynamic Id: Id(Heartbeat) - 0x400 + 0x07
 
 ID 0x148 D-GNSS Relative Position North and East
 ---
-Name: dgnss_relpos_ne
-Object-ID Version: 0
-Type: Data Object
-Interval: 100 ms
-Length: 8 Bytes
+Name: dgnss_relpos_ne  
+Object-ID Version: 0  
+Type: Data Object  
+Interval: 100 ms  
+Length: 8 Bytes  
 Dynamic Id: Id(Heartbeat) - 0x400 + 0x08
 
     No  Datapoint                Type      Unit / Comment
@@ -141,11 +141,11 @@ Dynamic Id: Id(Heartbeat) - 0x400 + 0x08
 
 ID 0x149 D-GNSS Relative Position Down and Length
 ---
-Name: dgnss_relpos_d_length
-Object-ID Version: 0
-Type: Data Object
-Interval: 100 ms
-Length: 8 Bytes
+Name: dgnss_relpos_d_length  
+Object-ID Version: 0  
+Type: Data Object  
+Interval: 100 ms  
+Length: 8 Bytes  
 Dynamic Id: Id(Heartbeat) - 0x400 + 0x09
 
     No  Datapoint                Type      Unit / Comment
