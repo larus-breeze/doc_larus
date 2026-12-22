@@ -86,6 +86,7 @@ Dynamic Id: Id(Heartbeat) + 0x02
                                            0x200e: ant_slave_right (Sensor Box)         
                                            0x200f: vario_press_TC (Sensor Box)          
                                            0x2010: horizon_date (Sensor Box)            
+                                           0x2011: gga_rmc_off (Sensor Box)             
 
                                            <Specific Command>                           
                                            0x3000: cmd_measure_pos_1 (Sensor Box)       
@@ -131,6 +132,7 @@ Dynamic Id: Id(Heartbeat) + 0x02
                                            0x200e: ant_slave_right     u8 0 get 1 set, u8 reserved, f32 unit m
                                            0x200f: vario_press_TC      u8 0 get 1 set, u8 reserved, f32 unit s
                                            0x2010: horizon_date        u8 0 get 1 set, u8 reserved, Date32    
+                                           0x2011: gga_rmc_off         u8 0 get 1 set, u8 reserved, f32 0, 1
 
                                            .                                            
                                            <Specific Command>                           

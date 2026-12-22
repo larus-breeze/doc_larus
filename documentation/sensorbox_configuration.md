@@ -70,6 +70,9 @@ D-GNSS Configuration
 - ANT_SLAVE_DOWN
 - ANT_SLAVE_RIGHT
 
+NMEA Output
+- GGA_RMC_off
+
 ---
 How does this work?
 ===

@@ -25,6 +25,13 @@ For the GNSS position, regular NMEA 0183 sentences are used
 
   1. $GPRMC Recommended Minimum Navigation Informatioin
   2. $GPGGA Global Positioning System Fix Data
+
+Both sentences can be switched off with the configuration parameter `GGA_RMC_off`
+(default 0). If it is set to 1, the sensor omits $GPRMC and $GPGGA and sends the
+`$PLARx` sentences only. This is useful if another device already provides the
+GNSS position to the host. The parameter can be set in `larus_sensor_config.ini`
+on the SD card (`GGA_RMC_off = 1`) or via CAN (config ID 0x2011). A change via
+CAN takes effect immediately.
      
 For the aircraft attitude, wind, and air density information, some supplementary data points were included. 
 The additions can be found in the protocol around the `$PLARx` NMEA sentences. 
