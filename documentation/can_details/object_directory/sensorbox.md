@@ -226,6 +226,7 @@ Dynamic Id: Id(Heartbeat) - 0x400 + 0x0f
                                            0x200e: ant_slave_right     f32 unit m       
                                            0x200f: vario_press_tc      f32 unit s     
                                            0x2010: horizon_date        Date32
+                                           0x2011: gga_rmc_off         f32 0 $GPRMC/$GPGGA on, 1 off
   
 
 ID 0x520 Heartbeat and other generic data points are defined in [this specification](generic.md).
